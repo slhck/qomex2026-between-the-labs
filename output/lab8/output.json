@@ -1,0 +1,1088 @@
+{
+    "dis_videos": [
+        {
+            "dis_video_name": "C01-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.6099955819468563,
+                    "quality_score_std": 0.1682613216636397,
+                    "quality_score_ci95": [
+                        0.32978546000786724,
+                        0.32978546000786724
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C01-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.6889254155566722,
+                    "quality_score_std": 0.1452450650719727,
+                    "quality_score_ci95": [
+                        0.28467451773846364,
+                        0.28467451773846364
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C01-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.006755273749993,
+                    "quality_score_std": 0.22454557645478074,
+                    "quality_score_ci95": [
+                        0.44010034802831205,
+                        0.44010034802831205
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C01-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.157284615031614,
+                    "quality_score_std": 0.1562059785736272,
+                    "quality_score_ci95": [
+                        0.30615746976516633,
+                        0.30615746976516633
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C01-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.128893061067366,
+                    "quality_score_std": 0.19300930421302387,
+                    "quality_score_ci95": [
+                        0.3782905158853582,
+                        0.3782905158853582
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C01-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.807565354388385,
+                    "quality_score_std": 0.12462935005334737,
+                    "quality_score_ci95": [
+                        0.2442685409305587,
+                        0.2442685409305587
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C02-H0100-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.1287499065159756,
+                    "quality_score_std": 0.19926472390045377,
+                    "quality_score_ci95": [
+                        0.39055088825593337,
+                        0.39055088825593337
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C02-H0250-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.8597639865228088,
+                    "quality_score_std": 0.2399240985150656,
+                    "quality_score_ci95": [
+                        0.47024163612558795,
+                        0.47024163612558795
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C02-H0250-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.5182530146241646,
+                    "quality_score_std": 0.21862481377892676,
+                    "quality_score_ci95": [
+                        0.4284958900141453,
+                        0.4284958900141453
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C02-H0250-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.765713164681012,
+                    "quality_score_std": 0.1895801628863788,
+                    "quality_score_ci95": [
+                        0.37156953605078696,
+                        0.37156953605078696
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C02-H0500-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.15331045877651,
+                    "quality_score_std": 0.1797793612283678,
+                    "quality_score_ci95": [
+                        0.35236035683315176,
+                        0.35236035683315176
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C02-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.901284313644439,
+                    "quality_score_std": 0.09356307625737366,
+                    "quality_score_ci95": [
+                        0.18337988694140206,
+                        0.18337988694140206
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C03-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.0241656738072624,
+                    "quality_score_std": 0.1383925371220058,
+                    "quality_score_ci95": [
+                        0.2712438370576465,
+                        0.2712438370576465
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C03-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.6718459041181766,
+                    "quality_score_std": 0.24848015500470647,
+                    "quality_score_ci95": [
+                        0.48701116460302446,
+                        0.48701116460302446
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C03-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.10603108776612,
+                    "quality_score_std": 0.13926754343942718,
+                    "quality_score_ci95": [
+                        0.2729588144395397,
+                        0.2729588144395397
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C03-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.9198499174239148,
+                    "quality_score_std": 0.26772975050742925,
+                    "quality_score_ci95": [
+                        0.524739601804541,
+                        0.524739601804541
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C03-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.496798651197567,
+                    "quality_score_std": 0.14491013490410806,
+                    "quality_score_ci95": [
+                        0.28401806800665563,
+                        0.28401806800665563
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C03-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.664244547015256,
+                    "quality_score_std": 0.1209691857199509,
+                    "quality_score_ci95": [
+                        0.23709476524367495,
+                        0.23709476524367495
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C04-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.962477414324795,
+                    "quality_score_std": 0.17373146136297407,
+                    "quality_score_ci95": [
+                        0.34050671501297464,
+                        0.34050671501297464
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C04-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.81249695412496,
+                    "quality_score_std": 0.09700528807816591,
+                    "quality_score_ci95": [
+                        0.19012648442168206,
+                        0.19012648442168206
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C04-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.6618909670798065,
+                    "quality_score_std": 0.15674940436682805,
+                    "quality_score_ci95": [
+                        0.3072225625828083,
+                        0.3072225625828083
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C04-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.545814063240094,
+                    "quality_score_std": 0.19501293636954942,
+                    "quality_score_ci95": [
+                        0.38221755476686203,
+                        0.38221755476686203
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C04-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.9684661381404873,
+                    "quality_score_std": 0.1988986113485257,
+                    "quality_score_ci95": [
+                        0.3898333222986564,
+                        0.3898333222986564
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C04-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.208899289063299,
+                    "quality_score_std": 0.16394646032449633,
+                    "quality_score_ci95": [
+                        0.3213285043775998,
+                        0.3213285043775998
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C05-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.1815737495134944,
+                    "quality_score_std": 0.10020831881163407,
+                    "quality_score_ci95": [
+                        0.1964042965380503,
+                        0.1964042965380503
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C05-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.286464202209765,
+                    "quality_score_std": 0.1146800876951505,
+                    "quality_score_ci95": [
+                        0.2247683846789872,
+                        0.2247683846789872
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C05-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.429148332563161,
+                    "quality_score_std": 0.2222618000065339,
+                    "quality_score_ci95": [
+                        0.43562423754080615,
+                        0.43562423754080615
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C05-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.560847810041267,
+                    "quality_score_std": 0.18279472964043944,
+                    "quality_score_ci95": [
+                        0.3582703583060757,
+                        0.3582703583060757
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C05-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.314139464554346,
+                    "quality_score_std": 0.0987429084519477,
+                    "quality_score_ci95": [
+                        0.19353215084947942,
+                        0.19353215084947942
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C05-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.619270660076589,
+                    "quality_score_std": 0.1365367725172714,
+                    "quality_score_ci95": [
+                        0.2676066126629512,
+                        0.2676066126629512
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C06-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.5595143320793954,
+                    "quality_score_std": 0.10389834245681558,
+                    "quality_score_ci95": [
+                        0.20363659528166025,
+                        0.20363659528166025
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C06-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.112040377849623,
+                    "quality_score_std": 0.18945196566704847,
+                    "quality_score_ci95": [
+                        0.3713182746287883,
+                        0.3713182746287883
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C06-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.303000918021116,
+                    "quality_score_std": 0.14814340708859097,
+                    "quality_score_ci95": [
+                        0.29035515215735475,
+                        0.29035515215735475
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C06-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.297950244358947,
+                    "quality_score_std": 0.14756829278881395,
+                    "quality_score_ci95": [
+                        0.2892279511343638,
+                        0.2892279511343638
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C06-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.727506651111475,
+                    "quality_score_std": 0.2893609403604509,
+                    "quality_score_ci95": [
+                        0.5671358686688693,
+                        0.5671358686688693
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C06-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.795231654550768,
+                    "quality_score_std": 0.10621098914164998,
+                    "quality_score_ci95": [
+                        0.20816929027806827,
+                        0.20816929027806827
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C07-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.5628989794305999,
+                    "quality_score_std": 0.18874532454623302,
+                    "quality_score_ci95": [
+                        0.3699332862976349,
+                        0.3699332862976349
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C07-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.487853693837151,
+                    "quality_score_std": 0.1178150477975048,
+                    "quality_score_ci95": [
+                        0.2309127810811975,
+                        0.2309127810811975
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C07-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.0701544066236166,
+                    "quality_score_std": 0.29015748658788676,
+                    "quality_score_ci95": [
+                        0.5686970674127945,
+                        0.5686970674127945
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C07-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.588581729594728,
+                    "quality_score_std": 0.21723126705979276,
+                    "quality_score_ci95": [
+                        0.4257645941865114,
+                        0.4257645941865114
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C07-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.124096675595006,
+                    "quality_score_std": 0.16468574977064235,
+                    "quality_score_ci95": [
+                        0.32277748212046814,
+                        0.32277748212046814
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C07-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.320987259202136,
+                    "quality_score_std": 0.17253868643152667,
+                    "quality_score_ci95": [
+                        0.338168923858335,
+                        0.338168923858335
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C09-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.218704731827948,
+                    "quality_score_std": 0.15338080770954154,
+                    "quality_score_ci95": [
+                        0.30062024787839303,
+                        0.30062024787839303
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C09-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.861325827127197,
+                    "quality_score_std": 0.20162825213003582,
+                    "quality_score_ci95": [
+                        0.395183309044785,
+                        0.395183309044785
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C09-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.4731041102115716,
+                    "quality_score_std": 0.18595723686465884,
+                    "quality_score_ci95": [
+                        0.36446874596525675,
+                        0.36446874596525675
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C09-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.743669014297746,
+                    "quality_score_std": 0.17560921770709925,
+                    "quality_score_ci95": [
+                        0.34418704233720626,
+                        0.34418704233720626
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C09-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.6781755279817343,
+                    "quality_score_std": 0.1716917386655873,
+                    "quality_score_ci95": [
+                        0.33650894011500443,
+                        0.33650894011500443
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C09-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.1537354359638625,
+                    "quality_score_std": 0.15867501876736237,
+                    "quality_score_ci95": [
+                        0.31099668978327955,
+                        0.31099668978327955
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C10-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.2088938211241178,
+                    "quality_score_std": 0.13384105228095067,
+                    "quality_score_ci95": [
+                        0.26232310882857207,
+                        0.26232310882857207
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C10-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.3317721354583596,
+                    "quality_score_std": 0.18319302874037963,
+                    "quality_score_ci95": [
+                        0.35905100860999445,
+                        0.35905100860999445
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C10-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.964657803577666,
+                    "quality_score_std": 0.17815029706590782,
+                    "quality_score_ci95": [
+                        0.34916745623729667,
+                        0.34916745623729667
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C10-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.576852221065458,
+                    "quality_score_std": 0.3624207519242406,
+                    "quality_score_ci95": [
+                        0.7103301769414346,
+                        0.7103301769414346
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C10-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.236313930549078,
+                    "quality_score_std": 0.23047236039995175,
+                    "quality_score_ci95": [
+                        0.45171660748948944,
+                        0.45171660748948944
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C10-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.615955420285599,
+                    "quality_score_std": 0.17076947181522006,
+                    "quality_score_ci95": [
+                        0.3347013339789587,
+                        0.3347013339789587
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C11-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.220362527563854,
+                    "quality_score_std": 0.16253254639061188,
+                    "quality_score_ci95": [
+                        0.31855728962374363,
+                        0.31855728962374363
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C11-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.2293558640067217,
+                    "quality_score_std": 0.13256429089785227,
+                    "quality_score_ci95": [
+                        0.2598207075881545,
+                        0.2598207075881545
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C11-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.8787256487979316,
+                    "quality_score_std": 0.18790677719576737,
+                    "quality_score_ci95": [
+                        0.3682897670326162,
+                        0.3682897670326162
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C11-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.8274473020181417,
+                    "quality_score_std": 0.17225683320461305,
+                    "quality_score_ci95": [
+                        0.3376165028077134,
+                        0.3376165028077134
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C11-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.135288162346226,
+                    "quality_score_std": 0.1835242843368883,
+                    "quality_score_ci95": [
+                        0.3597002563289276,
+                        0.3597002563289276
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "C11-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.5349246207760725,
+                    "quality_score_std": 0.17034212605605534,
+                    "quality_score_ci95": [
+                        0.3338637533848262,
+                        0.3338637533848262
+                    ]
+                }
+            }
+        }
+    ],
+    "observers": [
+        {
+            "observer": "L8_S01_KS",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.20000000000000004,
+                    "observer_bias_std": 0.08186955714444358,
+                    "observer_bias_ci95": [
+                        0.16046105722082363,
+                        0.16046105722082363
+                    ],
+                    "observer_inconsistency": 0.6341588627636127,
+                    "observer_inconsistency_std": 0.057890519018977175,
+                    "observer_inconsistency_ci95": [
+                        0.09594205990930642,
+                        0.13788871154718832
+                    ],
+                    "observer_scores_mean": 2.966666666666667,
+                    "observer_scores_std": 1.4715826703096073
+                }
+            }
+        },
+        {
+            "observer": "L8_S02_AF",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.2166666666666667,
+                    "observer_bias_std": 0.10076324986199167,
+                    "observer_bias_ci95": [
+                        0.1974919391995092,
+                        0.1974919391995092
+                    ],
+                    "observer_inconsistency": 0.7805087772504614,
+                    "observer_inconsistency_std": 0.07125037727848048,
+                    "observer_inconsistency_ci95": [
+                        0.11808337668004285,
+                        0.16971039271977334
+                    ],
+                    "observer_scores_mean": 2.95,
+                    "observer_scores_std": 1.5750661361775682
+                }
+            }
+        },
+        {
+            "observer": "L8_S03_AS",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.03333333333333331,
+                    "observer_bias_std": 0.08492522266243256,
+                    "observer_bias_ci95": [
+                        0.16645003940946132,
+                        0.16645003940946132
+                    ],
+                    "observer_inconsistency": 0.657827946089116,
+                    "observer_inconsistency_std": 0.06005120081505699,
+                    "observer_inconsistency_ci95": [
+                        0.09952296170498201,
+                        0.14303521283400117
+                    ],
+                    "observer_scores_mean": 3.1333333333333333,
+                    "observer_scores_std": 1.1897712198383168
+                }
+            }
+        },
+        {
+            "observer": "L8_S05_MB",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.55,
+                    "observer_bias_std": 0.0764239339418263,
+                    "observer_bias_ci95": [
+                        0.14978785356862187,
+                        0.14978785356862187
+                    ],
+                    "observer_inconsistency": 0.5919772468166978,
+                    "observer_inconsistency_std": 0.05403988192471686,
+                    "observer_inconsistency_ci95": [
+                        0.08956039222021382,
+                        0.12871692665948503
+                    ],
+                    "observer_scores_mean": 3.716666666666667,
+                    "observer_scores_std": 1.3303090701871585
+                }
+            }
+        },
+        {
+            "observer": "L8_S06_OB",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.24999999999999992,
+                    "observer_bias_std": 0.07681887565794608,
+                    "observer_bias_ci95": [
+                        0.150561923534548,
+                        0.150561923534548
+                    ],
+                    "observer_inconsistency": 0.5950364521952068,
+                    "observer_inconsistency_std": 0.05431914792330316,
+                    "observer_inconsistency_ci95": [
+                        0.09002322020060458,
+                        0.1293821068103427
+                    ],
+                    "observer_scores_mean": 3.4166666666666665,
+                    "observer_scores_std": 1.0846146269015966
+                }
+            }
+        },
+        {
+            "observer": "L8_S07_AS",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.5333333333333332,
+                    "observer_bias_std": 0.07742788871362002,
+                    "observer_bias_ci95": [
+                        0.1517555647631467,
+                        0.1517555647631467
+                    ],
+                    "observer_inconsistency": 0.5997538470397036,
+                    "observer_inconsistency_std": 0.05474978517940542,
+                    "observer_inconsistency_ci95": [
+                        0.09073691609821323,
+                        0.13040783637932213
+                    ],
+                    "observer_scores_mean": 2.6333333333333333,
+                    "observer_scores_std": 1.3161391348266416
+                }
+            }
+        },
+        {
+            "observer": "L8_S08_KW",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.21666666666666662,
+                    "observer_bias_std": 0.062481053203171835,
+                    "observer_bias_ci95": [
+                        0.12246036503608866,
+                        0.12246036503608866
+                    ],
+                    "observer_inconsistency": 0.4839761570187679,
+                    "observer_inconsistency_std": 0.04418077647409086,
+                    "observer_inconsistency_ci95": [
+                        0.07322087914850921,
+                        0.10523364511544092
+                    ],
+                    "observer_scores_mean": 3.3833333333333333,
+                    "observer_scores_std": 1.252885558310184
+                }
+            }
+        },
+        {
+            "observer": "L8_S09_AK",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.03333333333333335,
+                    "observer_bias_std": 0.06657479333846607,
+                    "observer_bias_ci95": [
+                        0.13048393195165994,
+                        0.13048393195165994
+                    ],
+                    "observer_inconsistency": 0.5156861317541589,
+                    "observer_inconsistency_std": 0.047075487785480305,
+                    "observer_inconsistency_ci95": [
+                        0.07801828950484689,
+                        0.11212852243435464
+                    ],
+                    "observer_scores_mean": 3.2,
+                    "observer_scores_std": 1.2220201853215575
+                }
+            }
+        },
+        {
+            "observer": "L8_S10_MP",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.18333333333333343,
+                    "observer_bias_std": 0.1106865327054323,
+                    "observer_bias_ci95": [
+                        0.21694117664133908,
+                        0.21694117664133908
+                    ],
+                    "observer_inconsistency": 0.857374195635164,
+                    "observer_inconsistency_std": 0.07826719784823867,
+                    "observer_inconsistency_ci95": [
+                        0.12971236589495505,
+                        0.1864236709311874
+                    ],
+                    "observer_scores_mean": 2.9833333333333334,
+                    "observer_scores_std": 1.3600449338982237
+                }
+            }
+        },
+        {
+            "observer": "L8_S11_PS",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.08333333333333336,
+                    "observer_bias_std": 0.07195488496089436,
+                    "observer_bias_ci95": [
+                        0.1410286963279545,
+                        0.1410286963279545
+                    ],
+                    "observer_inconsistency": 0.557360142263629,
+                    "observer_inconsistency_std": 0.05087978708018498,
+                    "observer_inconsistency_ci95": [
+                        0.08432316143478637,
+                        0.12118993583022296
+                    ],
+                    "observer_scores_mean": 3.25,
+                    "observer_scores_std": 1.0897247358851685
+                }
+            }
+        },
+        {
+            "observer": "L8_S12_ZB",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.016666666666666656,
+                    "observer_bias_std": 0.1285899308506701,
+                    "observer_bias_ci95": [
+                        0.2520311208700794,
+                        0.2520311208700794
+                    ],
+                    "observer_inconsistency": 0.9960533213492178,
+                    "observer_inconsistency_std": 0.09092681210159322,
+                    "observer_inconsistency_ci95": [
+                        0.15069316702961896,
+                        0.21657744955988628
+                    ],
+                    "observer_scores_mean": 3.183333333333333,
+                    "observer_scores_std": 1.1760338241545418
+                }
+            }
+        },
+        {
+            "observer": "L8_S16_AB",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.11666666666666665,
+                    "observer_bias_std": 0.07757499918728722,
+                    "observer_bias_ci95": [
+                        0.15204389540711546,
+                        0.15204389540711546
+                    ],
+                    "observer_inconsistency": 0.6008933598688343,
+                    "observer_inconsistency_std": 0.05485380798286546,
+                    "observer_inconsistency_ci95": [
+                        0.09090931329162853,
+                        0.13065560703274418
+                    ],
+                    "observer_scores_mean": 3.283333333333333,
+                    "observer_scores_std": 1.330309070187159
+                }
+            }
+        },
+        {
+            "observer": "L8_S19_PP",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.0166666666666667,
+                    "observer_bias_std": 0.08644035049722382,
+                    "observer_bias_ci95": [
+                        0.16941962936053878,
+                        0.16941962936053878
+                    ],
+                    "observer_inconsistency": 0.6695640758321599,
+                    "observer_inconsistency_std": 0.061122557977141764,
+                    "observer_inconsistency_ci95": [
+                        0.10129852383779452,
+                        0.14558706522279635
+                    ],
+                    "observer_scores_mean": 3.183333333333333,
+                    "observer_scores_std": 1.2314174308043917
+                }
+            }
+        },
+        {
+            "observer": "L8_S25_MS",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.11666666666666664,
+                    "observer_bias_std": 0.10732512219021857,
+                    "observer_bias_ci95": [
+                        0.21035294648794078,
+                        0.21035294648794078
+                    ],
+                    "observer_inconsistency": 0.8313368217447853,
+                    "observer_inconsistency_std": 0.07589032170946408,
+                    "observer_inconsistency_ci95": [
+                        0.1257731648014226,
+                        0.1807622189691811
+                    ],
+                    "observer_scores_mean": 3.05,
+                    "observer_scores_std": 1.296469565139627
+                }
+            }
+        }
+    ],
+    "stats": {
+        "models": {
+            "P910": {
+                "aic": 2.2042187852213346,
+                "bic": 2.70009898341382
+            }
+        }
+    }
+}

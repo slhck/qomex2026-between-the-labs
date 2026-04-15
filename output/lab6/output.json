@@ -1,0 +1,1298 @@
+{
+    "dis_videos": [
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C01-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.153194966656265,
+                    "quality_score_std": 0.08113813920558481,
+                    "quality_score_ci95": [
+                        0.159027507317378,
+                        0.159027507317378
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C01-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.3964432250079744,
+                    "quality_score_std": 0.0982616394847892,
+                    "quality_score_ci95": [
+                        0.19258888292460744,
+                        0.19258888292460744
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C01-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.5499515597909257,
+                    "quality_score_std": 0.14008397870754166,
+                    "quality_score_ci95": [
+                        0.27455899490763336,
+                        0.27455899490763336
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C01-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.8853755519833326,
+                    "quality_score_std": 0.22422204901252352,
+                    "quality_score_ci95": [
+                        0.4394662471825856,
+                        0.4394662471825856
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C01-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.351843556772609,
+                    "quality_score_std": 0.18152960199145746,
+                    "quality_score_ci95": [
+                        0.3557907587191769,
+                        0.3557907587191769
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C01-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.5704365041523936,
+                    "quality_score_std": 0.15192523068985153,
+                    "quality_score_ci95": [
+                        0.2977673751428814,
+                        0.2977673751428814
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C02-H0100-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.8210020346192979,
+                    "quality_score_std": 0.11599786254593807,
+                    "quality_score_ci95": [
+                        0.22735117067553676,
+                        0.22735117067553676
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C02-H0250-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.7622538416555675,
+                    "quality_score_std": 0.1898405018752937,
+                    "quality_score_ci95": [
+                        0.3720797900555006,
+                        0.3720797900555006
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C02-H0250-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.144358414014742,
+                    "quality_score_std": 0.15960341797344624,
+                    "quality_score_ci95": [
+                        0.3128163150912357,
+                        0.3128163150912357
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C02-H0250-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.3439526546836427,
+                    "quality_score_std": 0.1571675732793981,
+                    "quality_score_ci95": [
+                        0.30804215692468906,
+                        0.30804215692468906
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C02-H0500-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.8814741618651825,
+                    "quality_score_std": 0.18069083251436005,
+                    "quality_score_ci95": [
+                        0.3541468040948451,
+                        0.3541468040948451
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C02-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.321693381189678,
+                    "quality_score_std": 0.1325121801218984,
+                    "quality_score_ci95": [
+                        0.25971857255171593,
+                        0.25971857255171593
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C03-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.6493789179764207,
+                    "quality_score_std": 0.1334008316803314,
+                    "quality_score_ci95": [
+                        0.26146029406018234,
+                        0.26146029406018234
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C03-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.820639473906836,
+                    "quality_score_std": 0.12556072793344641,
+                    "quality_score_ci95": [
+                        0.24609400432043763,
+                        0.24609400432043763
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C03-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.4376194834465235,
+                    "quality_score_std": 0.19366327874684822,
+                    "quality_score_ci95": [
+                        0.3795722798126726,
+                        0.3795722798126726
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C03-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.2470044537428304,
+                    "quality_score_std": 0.24816196755328507,
+                    "quality_score_ci95": [
+                        0.4863875299257366,
+                        0.4863875299257366
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C03-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.585064337475805,
+                    "quality_score_std": 0.12670772766895005,
+                    "quality_score_ci95": [
+                        0.24834207792203533,
+                        0.24834207792203533
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C03-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.7237626046663355,
+                    "quality_score_std": 0.12268562194192001,
+                    "quality_score_ci95": [
+                        0.24045891158128554,
+                        0.24045891158128554
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C04-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.8103581832097473,
+                    "quality_score_std": 0.12362541531884616,
+                    "quality_score_ci95": [
+                        0.2423008690083257,
+                        0.2423008690083257
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C04-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.067417111417486,
+                    "quality_score_std": 0.14595123100294743,
+                    "quality_score_ci95": [
+                        0.28605857471653684,
+                        0.28605857471653684
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C04-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.4466796522233683,
+                    "quality_score_std": 0.1580701597757231,
+                    "quality_score_ci95": [
+                        0.30981119035402627,
+                        0.30981119035402627
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C04-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.0917490877887737,
+                    "quality_score_std": 0.14382099248947783,
+                    "quality_score_ci95": [
+                        0.28188339243967697,
+                        0.28188339243967697
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C04-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.9453277458089278,
+                    "quality_score_std": 0.19921156965798123,
+                    "quality_score_ci95": [
+                        0.3904467080668569,
+                        0.3904467080668569
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C04-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.624163759719215,
+                    "quality_score_std": 0.16708762424834084,
+                    "quality_score_ci95": [
+                        0.3274850600217781,
+                        0.3274850600217781
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C05-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 0.9775536993219335,
+                    "quality_score_std": 0.06459204441451044,
+                    "quality_score_ci95": [
+                        0.1265978233706639,
+                        0.1265978233706639
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C05-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.100994919849324,
+                    "quality_score_std": 0.06010589506362233,
+                    "quality_score_ci95": [
+                        0.11780515008889722,
+                        0.11780515008889722
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C05-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.3088423271651086,
+                    "quality_score_std": 0.09363762125997402,
+                    "quality_score_ci95": [
+                        0.18352599216469867,
+                        0.18352599216469867
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C05-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.2326104597349685,
+                    "quality_score_std": 0.18640541269141958,
+                    "quality_score_ci95": [
+                        0.36534715265867473,
+                        0.36534715265867473
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C05-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.663307176378885,
+                    "quality_score_std": 0.16853886731029932,
+                    "quality_score_ci95": [
+                        0.33032943837349427,
+                        0.33032943837349427
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C05-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.229131621364509,
+                    "quality_score_std": 0.160852482388476,
+                    "quality_score_ci95": [
+                        0.3152644313821174,
+                        0.3152644313821174
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C06-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.2163981997262814,
+                    "quality_score_std": 0.08679536977276939,
+                    "quality_score_ci95": [
+                        0.17011545293983707,
+                        0.17011545293983707
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C06-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.484541263938638,
+                    "quality_score_std": 0.10506862591784179,
+                    "quality_score_ci95": [
+                        0.20593030405393317,
+                        0.20593030405393317
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C06-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.6073334252581852,
+                    "quality_score_std": 0.14240570665554747,
+                    "quality_score_ci95": [
+                        0.2791094888166068,
+                        0.2791094888166068
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C06-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.8968108278593894,
+                    "quality_score_std": 0.14133494204768118,
+                    "quality_score_ci95": [
+                        0.27701083301577323,
+                        0.27701083301577323
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C06-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.8819487172767184,
+                    "quality_score_std": 0.23087675640066185,
+                    "quality_score_ci95": [
+                        0.4525092074750412,
+                        0.4525092074750412
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C06-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.359095917801378,
+                    "quality_score_std": 0.16470391347878272,
+                    "quality_score_ci95": [
+                        0.32281308226187494,
+                        0.32281308226187494
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C07-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.3579366753231235,
+                    "quality_score_std": 0.09456011435239199,
+                    "quality_score_ci95": [
+                        0.1853340417261142,
+                        0.1853340417261142
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C07-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.4230041296859253,
+                    "quality_score_std": 0.08081057971725412,
+                    "quality_score_ci95": [
+                        0.1583855038226294,
+                        0.1583855038226294
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C07-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.7365097911029466,
+                    "quality_score_std": 0.14457348224881117,
+                    "quality_score_ci95": [
+                        0.2833582422683799,
+                        0.2833582422683799
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C07-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.1130776038259462,
+                    "quality_score_std": 0.20296477932412446,
+                    "quality_score_ci95": [
+                        0.39780284888411094,
+                        0.39780284888411094
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C07-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.5990407739976864,
+                    "quality_score_std": 0.14118131273594117,
+                    "quality_score_ci95": [
+                        0.27670972570993524,
+                        0.27670972570993524
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C07-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.20903609433574,
+                    "quality_score_std": 0.11933807710069125,
+                    "quality_score_ci95": [
+                        0.2338978575942708,
+                        0.2338978575942708
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C09-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.934581446826213,
+                    "quality_score_std": 0.12191670569520821,
+                    "quality_score_ci95": [
+                        0.23895186649438027,
+                        0.23895186649438027
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C09-H0448-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.4919126005450387,
+                    "quality_score_std": 0.13001389803835425,
+                    "quality_score_ci95": [
+                        0.2548220395992528,
+                        0.2548220395992528
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C09-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.133241115295614,
+                    "quality_score_std": 0.13781062929732635,
+                    "quality_score_ci95": [
+                        0.2701033209975877,
+                        0.2701033209975877
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C09-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.8498872606158323,
+                    "quality_score_std": 0.1838132047451519,
+                    "quality_score_ci95": [
+                        0.3602665287723079,
+                        0.3602665287723079
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C09-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.705785062994171,
+                    "quality_score_std": 0.14152248472637688,
+                    "quality_score_ci95": [
+                        0.2773784091643096,
+                        0.2773784091643096
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C09-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.9794030884658422,
+                    "quality_score_std": 0.15976951795731487,
+                    "quality_score_ci95": [
+                        0.3131418644156188,
+                        0.3131418644156188
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C10-H0192-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.1157302457160494,
+                    "quality_score_std": 0.07290454043789663,
+                    "quality_score_ci95": [
+                        0.14288998307665987,
+                        0.14288998307665987
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C10-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.0071859483141687,
+                    "quality_score_std": 0.12223274365487821,
+                    "quality_score_ci95": [
+                        0.2395712882538151,
+                        0.2395712882538151
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C10-H0448-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 3.515661233198622,
+                    "quality_score_std": 0.1495416952605499,
+                    "quality_score_ci95": [
+                        0.29309574104286734,
+                        0.29309574104286734
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C10-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.691038527274877,
+                    "quality_score_std": 0.21839293315267508,
+                    "quality_score_ci95": [
+                        0.428041413261917,
+                        0.428041413261917
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C10-H1000-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.084231233241227,
+                    "quality_score_std": 0.14647895008816125,
+                    "quality_score_ci95": [
+                        0.2870928830147925,
+                        0.2870928830147925
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C10-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.342067017305696,
+                    "quality_score_std": 0.16287843714889286,
+                    "quality_score_ci95": [
+                        0.31923522167434404,
+                        0.31923522167434404
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C11-H0192-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.8429535319808215,
+                    "quality_score_std": 0.09774495713892628,
+                    "quality_score_ci95": [
+                        0.19157620619400995,
+                        0.19157620619400995
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C11-H0192-A064.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.8446371190445154,
+                    "quality_score_std": 0.11499575050298536,
+                    "quality_score_ci95": [
+                        0.22538707115583118,
+                        0.22538707115583118
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C11-H0448-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 2.9864855155226806,
+                    "quality_score_std": 0.1390473632928116,
+                    "quality_score_ci95": [
+                        0.272527270159379,
+                        0.272527270159379
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C11-H1000-A008.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 1.6897527461669222,
+                    "quality_score_std": 0.1730007790367578,
+                    "quality_score_ci95": [
+                        0.3390746068808838,
+                        0.3390746068808838
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C11-H1000-A032.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.116697946763468,
+                    "quality_score_std": 0.12861541069526916,
+                    "quality_score_ci95": [
+                        0.25208106034629973,
+                        0.25208106034629973
+                    ]
+                }
+            }
+        },
+        {
+            "dis_video_name": "D:\\MM6 Testing Suite - J\\Scenes\\C11-Horig-Aorig.wmv",
+            "models": {
+                "P910": {
+                    "quality_score": 4.30709673967434,
+                    "quality_score_std": 0.177676475767481,
+                    "quality_score_ci95": [
+                        0.348238785445232,
+                        0.348238785445232
+                    ]
+                }
+            }
+        }
+    ],
+    "observers": [
+        {
+            "observer": "L6_101",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.2555555555555556,
+                    "observer_bias_std": 0.08158543266637791,
+                    "observer_bias_ci95": [
+                        0.15990418460879405,
+                        0.15990418460879405
+                    ],
+                    "observer_inconsistency": 0.6319580440200165,
+                    "observer_inconsistency_std": 0.057689612643447706,
+                    "observer_inconsistency_ci95": [
+                        0.09560909746701327,
+                        0.13741017520760163
+                    ],
+                    "observer_scores_mean": 3.0833333333333335,
+                    "observer_scores_std": 1.307563467760637
+                }
+            }
+        },
+        {
+            "observer": "L6_102",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.04444444444444447,
+                    "observer_bias_std": 0.11729135764741694,
+                    "observer_bias_ci95": [
+                        0.2298863693346313,
+                        0.2298863693346313
+                    ],
+                    "observer_inconsistency": 0.9085349496450075,
+                    "observer_inconsistency_std": 0.08293751435687621,
+                    "observer_inconsistency_ci95": [
+                        0.13745248972579924,
+                        0.19754784007305992
+                    ],
+                    "observer_scores_mean": 2.783333333333333,
+                    "observer_scores_std": 1.5393902111622713
+                }
+            }
+        },
+        {
+            "observer": "L6_103",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.3722222222222223,
+                    "observer_bias_std": 0.12407492643426361,
+                    "observer_bias_ci95": [
+                        0.2431818928140993,
+                        0.2431818928140993
+                    ],
+                    "observer_inconsistency": 0.9610802475236273,
+                    "observer_inconsistency_std": 0.08773422181890703,
+                    "observer_inconsistency_ci95": [
+                        0.14540208156001772,
+                        0.20897305833898658
+                    ],
+                    "observer_scores_mean": 3.2,
+                    "observer_scores_std": 1.446835627614047
+                }
+            }
+        },
+        {
+            "observer": "L6_104",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.11111111111111113,
+                    "observer_bias_std": 0.09321505733405518,
+                    "observer_bias_ci95": [
+                        0.18269778377245477,
+                        0.18269778377245477
+                    ],
+                    "observer_inconsistency": 0.7220407293411305,
+                    "observer_inconsistency_std": 0.06591299911161222,
+                    "observer_inconsistency_ci95": [
+                        0.10923773044740756,
+                        0.1569973577591595
+                    ],
+                    "observer_scores_mean": 2.716666666666667,
+                    "observer_scores_std": 1.3427790419706276
+                }
+            }
+        },
+        {
+            "observer": "L6_105",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.23888888888888893,
+                    "observer_bias_std": 0.06461078984529715,
+                    "observer_bias_ci95": [
+                        0.1266345636651886,
+                        0.1266345636651886
+                    ],
+                    "observer_inconsistency": 0.5004730261122861,
+                    "observer_inconsistency_std": 0.04568672767768114,
+                    "observer_inconsistency_ci95": [
+                        0.07571669478055579,
+                        0.10882065171179242
+                    ],
+                    "observer_scores_mean": 3.066666666666667,
+                    "observer_scores_std": 1.0780641085864155
+                }
+            }
+        },
+        {
+            "observer": "L6_106",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.22222222222222227,
+                    "observer_bias_std": 0.10549964061586722,
+                    "observer_bias_ci95": [
+                        0.20677507562147512,
+                        0.20677507562147512
+                    ],
+                    "observer_inconsistency": 0.8171967022722432,
+                    "observer_inconsistency_std": 0.07459951132276704,
+                    "observer_inconsistency_ci95": [
+                        0.12363390243481732,
+                        0.17768765363598488
+                    ],
+                    "observer_scores_mean": 3.05,
+                    "observer_scores_std": 1.532155344604456
+                }
+            }
+        },
+        {
+            "observer": "L6_107",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.17777777777777773,
+                    "observer_bias_std": 0.08800356817927582,
+                    "observer_bias_ci95": [
+                        0.17248347348865342,
+                        0.17248347348865342
+                    ],
+                    "observer_inconsistency": 0.6816727079303289,
+                    "observer_inconsistency_std": 0.06222791980605688,
+                    "observer_inconsistency_ci95": [
+                        0.10313044194916421,
+                        0.14821991288393171
+                    ],
+                    "observer_scores_mean": 2.65,
+                    "observer_scores_std": 1.4121496615680174
+                }
+            }
+        },
+        {
+            "observer": "L6_108",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.2944444444444444,
+                    "observer_bias_std": 0.08671972866830069,
+                    "observer_bias_ci95": [
+                        0.1699671994007226,
+                        0.1699671994007226
+                    ],
+                    "observer_inconsistency": 0.6717281298399085,
+                    "observer_inconsistency_std": 0.061320108234731836,
+                    "observer_inconsistency_ci95": [
+                        0.10162592413360301,
+                        0.146057607600059
+                    ],
+                    "observer_scores_mean": 2.533333333333333,
+                    "observer_scores_std": 1.1025223605694154
+                }
+            }
+        },
+        {
+            "observer": "L6_109",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.21111111111111105,
+                    "observer_bias_std": 0.10576649094854203,
+                    "observer_bias_ci95": [
+                        0.20729809159950444,
+                        0.20729809159950444
+                    ],
+                    "observer_inconsistency": 0.8192637160610018,
+                    "observer_inconsistency_std": 0.07478820296905007,
+                    "observer_inconsistency_ci95": [
+                        0.12394662149056025,
+                        0.17813709601520217
+                    ],
+                    "observer_scores_mean": 2.6166666666666667,
+                    "observer_scores_std": 1.3050117070568965
+                }
+            }
+        },
+        {
+            "observer": "L6_110",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.13888888888888887,
+                    "observer_bias_std": 0.0931800205472922,
+                    "observer_bias_ci95": [
+                        0.18262911307187082,
+                        0.18262911307187082
+                    ],
+                    "observer_inconsistency": 0.7217693355578555,
+                    "observer_inconsistency_std": 0.06588822442695182,
+                    "observer_inconsistency_ci95": [
+                        0.10919667121108229,
+                        0.15693834708960167
+                    ],
+                    "observer_scores_mean": 2.966666666666667,
+                    "observer_scores_std": 1.3658534165698581
+                }
+            }
+        },
+        {
+            "observer": "L6_111",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.31111111111111117,
+                    "observer_bias_std": 0.0823615098814853,
+                    "observer_bias_ci95": [
+                        0.16142526490731593,
+                        0.16142526490731593
+                    ],
+                    "observer_inconsistency": 0.6379695122789805,
+                    "observer_inconsistency_std": 0.05823838214594747,
+                    "observer_inconsistency_ci95": [
+                        0.09651857406934437,
+                        0.13871728240330178
+                    ],
+                    "observer_scores_mean": 2.5166666666666666,
+                    "observer_scores_std": 1.2178076841421044
+                }
+            }
+        },
+        {
+            "observer": "L6_112",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.622222222222222,
+                    "observer_bias_std": 0.07371615507894212,
+                    "observer_bias_ci95": [
+                        0.14448071530852338,
+                        0.14448071530852338
+                    ],
+                    "observer_inconsistency": 0.5710028819343719,
+                    "observer_inconsistency_std": 0.0521251931279707,
+                    "observer_inconsistency_ci95": [
+                        0.08638717508132496,
+                        0.12415635308878561
+                    ],
+                    "observer_scores_mean": 3.45,
+                    "observer_scores_std": 1.1463710859345095
+                }
+            }
+        },
+        {
+            "observer": "L6_113",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.6944444444444445,
+                    "observer_bias_std": 0.09969203174140652,
+                    "observer_bias_ci95": [
+                        0.19539239453188711,
+                        0.19539239453188711
+                    ],
+                    "observer_inconsistency": 0.7722111573680975,
+                    "observer_inconsistency_std": 0.07049291168167202,
+                    "observer_inconsistency_ci95": [
+                        0.11682802760175494,
+                        0.1679061947787379
+                    ],
+                    "observer_scores_mean": 2.1333333333333333,
+                    "observer_scores_std": 1.231079020841293
+                }
+            }
+        },
+        {
+            "observer": "L6_114",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.1722222222222222,
+                    "observer_bias_std": 0.12428249888720802,
+                    "observer_bias_ci95": [
+                        0.24358872651897223,
+                        0.24358872651897223
+                    ],
+                    "observer_inconsistency": 0.9626880968303977,
+                    "observer_inconsistency_std": 0.0878809977227928,
+                    "observer_inconsistency_ci95": [
+                        0.14564533350140518,
+                        0.20932266201448585
+                    ],
+                    "observer_scores_mean": 3.0,
+                    "observer_scores_std": 1.5491933384829668
+                }
+            }
+        },
+        {
+            "observer": "L6_115",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.2944444444444444,
+                    "observer_bias_std": 0.0818424013179527,
+                    "observer_bias_ci95": [
+                        0.16040783288713456,
+                        0.16040783288713456
+                    ],
+                    "observer_inconsistency": 0.6339485146361096,
+                    "observer_inconsistency_std": 0.0578713169879482,
+                    "observer_inconsistency_ci95": [
+                        0.09591023628618026,
+                        0.1378429743762981
+                    ],
+                    "observer_scores_mean": 2.533333333333333,
+                    "observer_scores_std": 1.2445436468396311
+                }
+            }
+        },
+        {
+            "observer": "L6_116",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.10555555555555554,
+                    "observer_bias_std": 0.09852941467787617,
+                    "observer_bias_ci95": [
+                        0.19311371159205015,
+                        0.19311371159205015
+                    ],
+                    "observer_inconsistency": 0.7632055643179584,
+                    "observer_inconsistency_std": 0.0696708173012513,
+                    "observer_inconsistency_ci95": [
+                        0.11546556907808159,
+                        0.16594805826860465
+                    ],
+                    "observer_scores_mean": 2.933333333333333,
+                    "observer_scores_std": 1.4590712418826193
+                }
+            }
+        },
+        {
+            "observer": "L6_117",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.3055555555555556,
+                    "observer_bias_std": 0.10238033418725516,
+                    "observer_bias_ci95": [
+                        0.20066135979365263,
+                        0.20066135979365263
+                    ],
+                    "observer_inconsistency": 0.7930346585727783,
+                    "observer_inconsistency_std": 0.07239382859227311,
+                    "observer_inconsistency_ci95": [
+                        0.11997842053546644,
+                        0.1724339652154732
+                    ],
+                    "observer_scores_mean": 3.1333333333333333,
+                    "observer_scores_std": 1.3097921802925672
+                }
+            }
+        },
+        {
+            "observer": "L6_118",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.5111111111111113,
+                    "observer_bias_std": 0.10340549843830256,
+                    "observer_bias_ci95": [
+                        0.2026706407191355,
+                        0.2026706407191355
+                    ],
+                    "observer_inconsistency": 0.800975546715646,
+                    "observer_inconsistency_std": 0.07311872913006857,
+                    "observer_inconsistency_ci95": [
+                        0.1211797995757529,
+                        0.17416059697740838
+                    ],
+                    "observer_scores_mean": 2.316666666666667,
+                    "observer_scores_std": 1.396324540435433
+                }
+            }
+        },
+        {
+            "observer": "L6_119",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.27222222222222225,
+                    "observer_bias_std": 0.08883059378397688,
+                    "observer_bias_ci95": [
+                        0.17410441059284332,
+                        0.17410441059284332
+                    ],
+                    "observer_inconsistency": 0.6880788207181167,
+                    "observer_inconsistency_std": 0.06281271523145314,
+                    "observer_inconsistency_ci95": [
+                        0.10409962442529215,
+                        0.14961282984875113
+                    ],
+                    "observer_scores_mean": 3.1,
+                    "observer_scores_std": 1.4224392195567912
+                }
+            }
+        },
+        {
+            "observer": "L6_120",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.011111111111111129,
+                    "observer_bias_std": 0.07868667177757359,
+                    "observer_bias_ci95": [
+                        0.15422272921717312,
+                        0.15422272921717312
+                    ],
+                    "observer_inconsistency": 0.6095043387260634,
+                    "observer_inconsistency_std": 0.05563987916707085,
+                    "observer_inconsistency_ci95": [
+                        0.09221207053103338,
+                        0.13252794036986573
+                    ],
+                    "observer_scores_mean": 2.816666666666667,
+                    "observer_scores_std": 1.1473399186330477
+                }
+            }
+        },
+        {
+            "observer": "L6_121",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.4555555555555556,
+                    "observer_bias_std": 0.07398443090313073,
+                    "observer_bias_ci95": [
+                        0.14500652519290008,
+                        0.14500652519290008
+                    ],
+                    "observer_inconsistency": 0.5730809375329171,
+                    "observer_inconsistency_std": 0.052314892771759325,
+                    "observer_inconsistency_ci95": [
+                        0.08670156465535321,
+                        0.12460819635051677
+                    ],
+                    "observer_scores_mean": 3.283333333333333,
+                    "observer_scores_std": 1.0968388922515266
+                }
+            }
+        },
+        {
+            "observer": "L6_122",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.3444444444444444,
+                    "observer_bias_std": 0.07766816695034463,
+                    "observer_bias_ci95": [
+                        0.15222650049599745,
+                        0.15222650049599745
+                    ],
+                    "observer_inconsistency": 0.6016150342582846,
+                    "observer_inconsistency_std": 0.05491968755330789,
+                    "observer_inconsistency_ci95": [
+                        0.09101849559841821,
+                        0.1308125247351701
+                    ],
+                    "observer_scores_mean": 2.4833333333333334,
+                    "observer_scores_std": 1.2448783965601713
+                }
+            }
+        },
+        {
+            "observer": "L6_123",
+            "models": {
+                "P910": {
+                    "observer_bias": 0.055555555555555504,
+                    "observer_bias_std": 0.09057954868269844,
+                    "observer_bias_ci95": [
+                        0.17753229223614161,
+                        0.17753229223614161
+                    ],
+                    "observer_inconsistency": 0.7016261671101502,
+                    "observer_inconsistency_std": 0.06404941312099988,
+                    "observer_inconsistency_ci95": [
+                        0.10614920599779018,
+                        0.1525585052127132
+                    ],
+                    "observer_scores_mean": 2.8833333333333333,
+                    "observer_scores_std": 1.239511552543537
+                }
+            }
+        },
+        {
+            "observer": "L6_124",
+            "models": {
+                "P910": {
+                    "observer_bias": -0.21111111111111114,
+                    "observer_bias_std": 0.1153666361096514,
+                    "observer_bias_ci95": [
+                        0.22611399210947233,
+                        0.22611399210947233
+                    ],
+                    "observer_inconsistency": 0.8936261207213021,
+                    "observer_inconsistency_std": 0.08157653072411497,
+                    "observer_inconsistency_ci95": [
+                        0.13519692910563816,
+                        0.19430612994066762
+                    ],
+                    "observer_scores_mean": 2.6166666666666667,
+                    "observer_scores_std": 1.4270209840394388
+                }
+            }
+        }
+    ],
+    "stats": {
+        "models": {
+            "P910": {
+                "aic": 2.3205741317372124,
+                "bic": 2.716004011179966
+            }
+        }
+    }
+}

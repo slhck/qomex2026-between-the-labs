@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the following paper."
+title: "Between the Labs: Analysis Data and Scripts"
+type: dataset
+authors:
+  - family-names: Robitza
+    given-names: Werner
+    affiliation: "AVEQ GmbH, Vienna, Austria"
+    email: werner.robitza@aveq.info
+  - family-names: Raake
+    given-names: Alexander
+    affiliation: "RWTH Aachen University, Aachen, Germany"
+repository-code: "https://github.com/slhck/qomex2026-between-the-labs"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Between the Labs: An Analysis of Individual Rating Biases in Multi-Lab Subjective Experiments"
+  authors:
+    - family-names: Robitza
+      given-names: Werner
+      affiliation: "AVEQ GmbH, Vienna, Austria"
+    - family-names: Raake
+      given-names: Alexander
+      affiliation: "RWTH Aachen University, Aachen, Germany"
+  collection-title: "Proc. 17th International Conference on Quality of Multimedia Experience (QoMEX)"
+  year: 2026
